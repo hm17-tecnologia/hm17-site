@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HM17 Tecnologia e Serviços</title>
-<meta name="description" content="A HM17 cria, desenvolve e opera produtos digitais que transformam negócios e geram oportunidades reais para pessoas. Criadora do OrderFlow.">
+<meta name="description" content="A HM17 cria, desenvolve e opera produtos digitais: OrderFlow, Canta Meu Nome, geração e qualificação de leads, ETL de dados e automações para empresas.">
 <meta property="og:title" content="HM17 Tecnologia e Serviços">
 <meta property="og:description" content="Ideias de hoje. Oportunidades para amanhã.">
 <meta property="og:image" content="https://hm17.com.br/assets/hm17-icone-azul-512.png">
@@ -303,6 +303,22 @@
     *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
     .rv{opacity:1;transform:none}
   }
+  /* Canta Meu Nome e Leads (dez/2026) */
+  .p2{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:40px;margin-top:22px}
+  .p2 .art{border-radius:20px;overflow:hidden;border:1px solid var(--line);max-width:380px;justify-self:center;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+  .p2 .art img{display:block;width:100%;height:auto}
+  .p2 .nm{display:inline-flex;align-items:center;gap:10px;font-family:Montserrat,system-ui,sans-serif;font-weight:800;color:#fff;font-size:20px;margin-bottom:14px}
+  .p2 .nm i{width:34px;height:34px;border-radius:50%;background:#B0123B;display:grid;place-items:center;font-style:normal}
+  .tagp{display:inline-block;font-size:12px;font-weight:600;color:var(--beige);border:1px solid rgba(244,179,138,.35);border-radius:999px;padding:4px 10px;margin-bottom:12px}
+  .flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:8px}
+  .flow div{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--panel)}
+  .flow b{display:block;font-family:Montserrat,system-ui,sans-serif;color:var(--sky);font-size:13px;letter-spacing:.08em;margin-bottom:8px}
+  .flow strong{display:block;color:#fff;font-size:17px;margin-bottom:6px}
+  .flow span{color:var(--muted);font-size:14.5px}
+  .lgpd{display:flex;gap:14px;align-items:flex-start;margin-top:22px;border:1px solid rgba(52,211,153,.3);border-radius:18px;padding:18px 20px;background:rgba(52,211,153,.06);color:var(--text);font-size:15px}
+  .lgpd svg{flex:none;margin-top:2px}
+  @media (max-width:900px){.p2{grid-template-columns:1fr;padding:26px;gap:24px}.flow{grid-template-columns:1fr 1fr}}
+  @media (max-width:560px){.flow{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -316,6 +332,7 @@
     <nav class="menu" id="menu" aria-label="Principal">
       <a href="#produtos">Produtos</a>
       <a href="#servicos">Serviços</a>
+      <a href="#leads">Leads</a>
       <a href="#labs">Labs</a>
       <a href="#portfolio">Portfólio</a>
       <a href="#sobre">Sobre</a>
@@ -358,8 +375,8 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="track">
-      <span>Pedidos online</span><span>Pix automático</span><span>Nota fiscal NFC-e</span><span>Assistente com IA</span><span>Relatórios gerenciais</span><span>Cozinha e impressão</span><span>Sistemas sob medida</span><span>Automação e integrações</span><span>Dados e indicadores</span>
-      <span>Pedidos online</span><span>Pix automático</span><span>Nota fiscal NFC-e</span><span>Assistente com IA</span><span>Relatórios gerenciais</span><span>Cozinha e impressão</span><span>Sistemas sob medida</span><span>Automação e integrações</span><span>Dados e indicadores</span>
+      <span>Pedidos online</span><span>Pix automático</span><span>Nota fiscal NFC-e</span><span>Assistente com IA</span><span>Relatórios gerenciais</span><span>Cozinha e impressão</span><span>Sistemas sob medida</span><span>Automação e integrações</span><span>Dados e indicadores</span><span>Qualificação de leads</span><span>ETL de dados</span><span>Músicas personalizadas</span>
+      <span>Pedidos online</span><span>Pix automático</span><span>Nota fiscal NFC-e</span><span>Assistente com IA</span><span>Relatórios gerenciais</span><span>Cozinha e impressão</span><span>Sistemas sob medida</span><span>Automação e integrações</span><span>Dados e indicadores</span><span>Qualificação de leads</span><span>ETL de dados</span><span>Músicas personalizadas</span>
     </div>
   </div>
 
@@ -367,7 +384,7 @@
     <div class="wrap">
       <div class="head rv">
         <div class="eyebrow">Produtos</div>
-        <h2>Produtos próprios, feitos para o dia a dia de quem empreende</h2>
+        <h2>Produtos próprios, feitos para resolver problemas reais</h2>
         <p>Desenvolvemos e operamos nossos produtos de ponta a ponta: tecnologia, suporte e evolução contínua.</p>
       </div>
 
@@ -432,6 +449,25 @@
         </div>
       </article>
 
+      <article class="product rv">
+        <div class="p2">
+          <div>
+            <span class="tagp">Produto HM17 · para presentear</span>
+            <div class="nm"><i aria-hidden="true">♪</i>Canta Meu Nome</div>
+            <h3>Uma música com o <span class="grad">nome de quem você ama</span></h3>
+            <p>A pessoa conta as lembranças, escolhe o estilo e a voz, paga online e recebe uma música original com o nome cantado, pronta em até 3 horas, com letra e download.</p>
+            <ul class="checks">
+              <li>Pedido em 3 passos, sem cadastro e sem baixar aplicativo</li>
+              <li>26 estilos, de sertanejo e MPB a gospel e Natal clássico</li>
+              <li>Pagamento por Pix ou cartão confirmado na hora</li>
+              <li>Criação com IA, revisada por pessoas antes da entrega</li>
+            </ul>
+            <a class="btn btn-primary" href="https://cantameunome.com.br" target="_blank" rel="noopener">Conhecer o Canta Meu Nome <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="art"><img src="assets/cmn/cmn-arte.webp" alt="Arte do Canta Meu Nome: escreva aqui o nome de quem você ama, a gente transforma em música de Natal" width="720" height="900" loading="lazy"></div>
+        </div>
+      </article>
+
       <div class="soon rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7CB4FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span><b>Novos produtos em desenvolvimento.</b> Quer saber primeiro? Fale com a gente.</span></div>
     </div>
   </section>
@@ -481,6 +517,41 @@
         <div><b>03</b><strong>Operação</strong><span>Colocamos no ar e acompanhamos de perto.</span></div>
         <div><b>04</b><strong>Evolução</strong><span>Melhoria contínua guiada por dados.</span></div>
       </div>
+    </div>
+  </section>
+
+  <section id="leads">
+    <div class="wrap">
+      <div class="head rv">
+        <div class="eyebrow">Leads e dados</div>
+        <h2>Leads qualificados, <span class="grad">prontos para vender</span></h2>
+        <p>Captamos, tratamos e qualificamos contatos para o seu time comercial. Ou recebemos a sua base e devolvemos limpa, completa e organizada por prioridade.</p>
+      </div>
+      <div class="flow rv">
+        <div><b>01</b><strong>Captação</strong><span>Formulários, anúncios e bases públicas, como empresas por atividade (CNAE) e região.</span></div>
+        <div><b>02</b><strong>Tratamento (ETL)</strong><span>Extração, limpeza, padronização, remoção de duplicados e enriquecimento dos dados.</span></div>
+        <div><b>03</b><strong>Qualificação</strong><span>Validação de telefone e e-mail e pontuação pelos critérios que o seu comercial definir.</span></div>
+        <div><b>04</b><strong>Entrega</strong><span>No seu CRM, planilha, API ou WhatsApp, com distribuição e alertas automáticos.</span></div>
+      </div>
+      <div class="cards" style="margin-top:22px">
+        <div class="card rv">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0114 0M19 8v6M16 11h6"/></svg></div>
+          <h3>Venda de leads</h3>
+          <p>Leads qualificados por segmento e região, com critérios combinados antes. Você paga pelo lead que atende ao combinado.</p>
+        </div>
+        <div class="card rv d1">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+          <h3>Tratamento da sua base</h3>
+          <p>Unimos planilhas e sistemas, corrigimos e completamos os cadastros e devolvemos a base pronta para campanha e atendimento.</p>
+        </div>
+        <div class="card rv d2">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg></div>
+          <h3>Automações comerciais</h3>
+          <p>Distribuição de leads por vendedor, follow-up, avisos de novo contato e integração com CRM e WhatsApp, sem trabalho manual.</p>
+        </div>
+      </div>
+      <div class="lgpd rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span><b>LGPD em primeiro lugar.</b> Trabalhamos só com dados de origem lícita, registramos a origem e a base legal de cada lead e respeitamos o pedido de quem não quer mais ser contatado.</span></div>
+      <div class="rv" style="margin-top:24px"><a class="btn btn-primary" href="mailto:contato@hm17.com.br?subject=Quero%20leads%20qualificados">Quero leads qualificados <span aria-hidden="true">→</span></a></div>
     </div>
   </section>
 
